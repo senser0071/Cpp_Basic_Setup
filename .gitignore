@@ -16,8 +16,9 @@
 
 # Debugger Files
 *.pdb
+*.dwo
 
-# Compiled Dynamic libraries
+# Compiled Dynamic Libraries
 *.so
 *.dylib
 *.dll
@@ -26,7 +27,7 @@
 *.mod
 *.smod
 
-# Compiled Static libraries
+# Compiled Static Libraries
 *.lai
 *.la
 *.a
@@ -37,5 +38,6 @@
 *.out
 *.app
 
-# debug information files
-*.dwo
+# Build directory
+build/
+
